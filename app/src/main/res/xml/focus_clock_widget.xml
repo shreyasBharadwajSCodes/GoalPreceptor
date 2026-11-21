@@ -1,0 +1,7 @@
+<appwidget-provider xmlns:android="http://schemas.android.com/apk/res/android"
+    android:minWidth="220dp" android:minHeight="90dp"
+    android:targetCellWidth="4" android:targetCellHeight="2"
+    android:resizeMode="horizontal|vertical"
+    android:initialLayout="@layout/focus_clock_widget"
+    android:previewLayout="@layout/focus_clock_widget"
+    android:updatePeriodMillis="0" android:widgetCategory="home_screen" />

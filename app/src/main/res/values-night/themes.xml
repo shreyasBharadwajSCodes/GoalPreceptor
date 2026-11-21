@@ -1,0 +1,17 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Theme.GoalPreceptor" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <!-- Primary brand color. -->
+        <item name="colorPrimary">@color/goal_accent</item>
+        <item name="colorPrimaryVariant">@color/goal_background</item>
+        <item name="colorOnPrimary">@color/goal_on_accent</item>
+        <!-- Secondary brand color. -->
+        <item name="colorSecondary">@color/goal_accent</item>
+        <item name="colorSecondaryVariant">@color/goal_background</item>
+        <item name="colorOnSecondary">@color/goal_on_accent</item>
+        <!-- Status bar color. -->
+        <item name="android:statusBarColor">?attr/colorPrimaryVariant</item>
+        <item name="android:windowBackground">@color/goal_background</item>
+        <!-- Customize your theme here. -->
+    </style>
+</resources>

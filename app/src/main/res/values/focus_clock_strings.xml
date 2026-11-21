@@ -1,0 +1,9 @@
+<resources>
+    <string name="focus_clock">Focus clock</string>
+    <string name="focus_choose">Choose task</string>
+    <string name="focus_done">Completed</string>
+    <string name="focus_empty">You have no tasks lol</string>
+    <string name="focus_open">Go to app</string>
+    <string name="focus_parent">Complete parent?</string>
+    <string name="focus_keep">Keep parent unfinished</string>
+</resources>
